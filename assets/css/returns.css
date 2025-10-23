@@ -1,0 +1,99 @@
+/* MODERN PRODUCT CARD STYLES - TARGETING CURRENT HTML STRUCTURE */
+.product-card {
+    border: 1px solid #e0e0e0; /* Light border */
+    border-radius: 12px; /* Softer rounded corners */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Subtle shadow */
+    transition: transform 0.25s ease-out, box-shadow 0.25s ease-out;
+    cursor: pointer;
+    background-color: #ffffff;
+    overflow: hidden; /* Ensures content respects border-radius */
+}.product-card:hover {
+    transform: translateY(-6px); /* Lift effect on hover */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); /* Deeper shadow on hover */
+}.product-card .card-body {
+    padding: 1rem; /* Consistent padding */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center content as per current text-center */
+}/* أنماط جديدة لحاوية الأيقونة */
+.product-card .product-icon-placeholder {
+    width: 100%; 
+    height: 100px; /* ارتفاع ثابت لمكان الأيقونة، عدله حسب الحاجة */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa; /* لون خلفية فاتح */
+    border-radius: 8px; /* تقويس الزوايا */
+    color: #adb5bd; /* لون الأيقونة الافتراضي */
+    margin-bottom: 1rem; /* نفس الهامش السفلي الذي كان للصورة */
+}.product-card .product-icon-placeholder i {
+    color: #007bff; /* مثال: تغيير لون الأيقونة إلى الأزرق */
+}.product-card .card-title {
+    font-size: 0.95rem; /* Slightly adjusted font size */
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.75rem; /* Space below title */
+    line-height: 1.3;
+    min-height: calc(0.95rem * 1.3 * 2); /* Reserve space for two lines */
+    display: -webkit-box;
+    display: box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2; /* دعم line-clamp للمتصفحات الحديثة */
+    -webkit-box-orient: vertical;
+    box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}.product-card .small { /* Container for badges */
+    width: 100%;
+}.product-card .badge {
+    font-size: 0.75rem; /* Slightly smaller badges */
+    padding: 0.4em 0.7em;
+    font-weight: 500;
+}.product-card .badge.bg-secondary { /* Barcode badge */
+    background-color: #6c757d !important; /* Ensure color override if needed */
+    color: #fff;
+    width: 100%; /* Make barcode badge full width */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.product-card .badge.bg-secondary i {
+    margin-left: 4px; /* RTL */
+}.product-card .d-flex.justify-content-center.gap-2 {
+    margin-top: 0.5rem; /* Space above price/quantity badges */
+}.product-card .badge.bg-success { /* Price badge */
+    background-color: #198754 !important;
+}.product-card .badge.bg-info { /* Quantity badge */
+    background-color: #0dcaf0 !important;
+    color: #000 !important; /* Better contrast for light blue */
+}/* General card styling (if you want to keep some base for other cards) */
+.card {
+    /* If you have other .card elements on the page that are NOT product-card, 
+       you might want to keep some general .card styles here or adjust them. 
+       The styles above are specific to .product-card. */
+    margin-bottom: 1.5rem;
+    /* border: none; /* This was in your original, re-add if needed for other cards */
+    /* box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Original shadow */ 
+}.card-header {
+     /* border-radius: 15px 15px 0 0 !important; /* Original */
+    padding: 1rem 1.5rem;
+}/* Optional: Style for the main "Available Products" card header */
+.card > .card-header.bg-primary.text-white { /* Targeting the existing header */
+    background-image: linear-gradient(to right, #0069d9, #007bff);
+    border-bottom: none;
+    border-top-left-radius: 12px; /* Match card's border-radius if .product-card is the main card */
+    border-top-right-radius: 12px; /* Match card's border-radius if .product-card is the main card */
+}/* Styles for table, modal, etc. from your original CSS if still needed */
+.table th, .table td {
+    vertical-align: middle;
+}
+.modal-body {
+    max-height: 70vh;
+    overflow-y: auto;
+}
+#selectedProductsTable tfoot td {
+    font-weight: bold;
+}
+.btn-danger {
+    color: white !important;
+}
